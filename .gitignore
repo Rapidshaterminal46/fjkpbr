@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+data/
+data_demo/
+outputs/
+outputs_demo/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# keep forward_log/ in git: it is your timestamped track record
+last_run.txt
